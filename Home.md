@@ -26,3 +26,4 @@
 - ログはCloudWatch Logs
 - 取引結果の通知はGmail
 - Java/Terraform
+- CircleCI
